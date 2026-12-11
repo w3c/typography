@@ -92,7 +92,7 @@ langData = [
 ]},
 
 {script:"Japn", languages:[
-{lang: "Japanese", url:"https://www.w3.org/TR/jpan-gap/", tentative:true, writing_mode:"1", bidi_text:"-", fonts:"-", glyphs:"1", cursive:"-", letterforms:"-", transforms:"1", encoding:"-", segmentation:"-", punctuation_etc:"", quotations:"2", emphasis:"2", abbrev:"", inline_notes:"1", text_decoration:"1", data_formats:"", line_breaking:"", justification:"", spacing:"2", baselines:"-", lists:"1", initials:"", page_layout:"", grids_tables:"-", footnotes_etc:"-", headers_footers:"-", interaction:"1"},
+{lang: "Japanese", url:"https://www.w3.org/TR/jpan-gap/", tentative:true, writing_mode:"1", bidi_text:"-", fonts:"-", glyphs:"1", cursive:"-", letterforms:"-", transforms:"1", encoding:"-", segmentation:"-", punctuation_etc:"", quotations:"2", emphasis:"2", abbrev:"-", inline_notes:"1", text_decoration:"1", data_formats:"", line_breaking:"", justification:"2", spacing:"1", baselines:"-", lists:"1", initials:"", page_layout:"2", grids_tables:"-", footnotes_etc:"-", headers_footers:"-", interaction:"1"},
 ]},
 
 {script:"Khmr", languages:[

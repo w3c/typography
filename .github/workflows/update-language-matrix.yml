@@ -1,4 +1,4 @@
-name: Update Chinese language matrix scores
+name: Update Chinese and Japanese language matrix scores
 
 on:
   schedule:
@@ -10,7 +10,7 @@ permissions:
   pull-requests: write
 
 concurrency:
-  group: update-clreq-matrix
+  group: update-language-matrix
 
 jobs:
   update:
@@ -28,6 +28,8 @@ jobs:
         run: npm ci --prefix gap-analysis/scripts
       - name: Refresh Chinese matrix scores
         run: node gap-analysis/scripts/update-clreq.mjs
+      - name: Refresh Japanese matrix scores
+        run: node gap-analysis/scripts/update-jlreq.mjs
       - name: Validate matrix data
         run: node --check gap-analysis/language-matrix-data/language-matrix-data.js
       - name: Create or update pull request
@@ -35,6 +37,10 @@ jobs:
         with:
           branch: automation/clreq-matrix-scores
           add-paths: gap-analysis/language-matrix-data/language-matrix-data.js
-          commit-message: Update Chinese language matrix scores
-          title: Update Chinese language matrix scores
-          body: Refreshes the Simplified and Traditional Chinese scores from **Show summary** in the [Chinese Layout Gap Analysis editor’s draft](https://www.w3.org/International/clreq/gap-analysis/).
+          commit-message: Update Chinese and Japanese language matrix scores
+          title: Update Chinese and Japanese language matrix scores
+          body: |
+            Refreshes the matrix scores from **Show summary** in the editor’s drafts.
+
+            - [Chinese Layout Gap Analysis](https://www.w3.org/International/clreq/gap-analysis/)
+            - [Japanese Gap Analysis](https://www.w3.org/International/jlreq/gap-analysis/)
