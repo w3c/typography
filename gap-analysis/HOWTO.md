@@ -11,3 +11,5 @@ git diff -- gap-analysis/language-matrix-data/language-matrix-data.js
 ```
 
 The updater uses **Show summary** in the [Chinese editor’s draft](https://www.w3.org/International/clreq/gap-analysis/) and updates the scores for Simplified and Traditional Chinese. Pass `--summary` to print the validated draft rows without writing the matrix file.
+
+The [GitHub Actions workflow](../.github/workflows/update-clreq-matrix.yml) runs daily at 08:00 UTC and can also be run manually from the Actions tab. It creates or updates a pull request when the scores differ from the default branch.

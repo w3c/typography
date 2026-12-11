@@ -1,0 +1,40 @@
+name: Update Chinese language matrix scores
+
+on:
+  schedule:
+    - cron: '0 8 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: update-clreq-matrix
+
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Install updater dependencies
+        run: npm ci --prefix gap-analysis/scripts
+      - name: Refresh Chinese matrix scores
+        run: node gap-analysis/scripts/update-clreq.mjs
+      - name: Validate matrix data
+        run: node --check gap-analysis/language-matrix-data/language-matrix-data.js
+      - name: Create or update pull request
+        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8
+        with:
+          branch: automation/clreq-matrix-scores
+          add-paths: gap-analysis/language-matrix-data/language-matrix-data.js
+          commit-message: Update Chinese language matrix scores
+          title: Update Chinese language matrix scores
+          body: Refreshes the Simplified and Traditional Chinese scores from **Show summary** in the [Chinese Layout Gap Analysis editor’s draft](https://www.w3.org/International/clreq/gap-analysis/).
