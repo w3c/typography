@@ -81,6 +81,7 @@ vertical_text = {
 	["Gujarati","https://www.w3.org/TR/gujr-gap/#vertical_text"],
 	["Hungarian","https://www.w3.org/TR/latn-hu-gap/#vertical_text"],
 	["Japanese","https://www.w3.org/TR/jpan-gap/#vertical_text"],
+	["Mongolian","https://www.w3.org/TR/mong-gap/#vertical_text"],
 	["Tamil","https://www.w3.org/TR/taml-gap/#vertical_text"]
 	]
 }
@@ -591,7 +592,7 @@ segmentation = {
 	{ 	"title":"Tibetan Layout Requirements", 
 		"sections": [ 
 			{"title":"Tibetan Syllables", "url":"https://www.w3.org/TR/tlreq/#tibetan_syllables"},
-			{"title":"Text Segmentation in Tibetan", "url":"https://www.w3.org/TR/tlreq/#text_segmentation"}
+			{"title":"Text Segmentation in Tibetan", "url":"https://www.w3.org/TR/tlreq/#grapheme-word-segmentation-selection"}
 			]
 		},
 	{ 	"title":"Orthography Notes", 
@@ -926,8 +927,8 @@ inline_notes = {
 		},
 	{ 	"title":"The Manual of the Phonetic Symbols of the Mandarin Script", 
 		"sections": [ 
-			{"title":"english", "url":"http://language.moe.gov.tw/001/Upload/files/site_content/M0001/juyin/html_en/index.html"},
-			{"title":"chinese", "url":"http://language.moe.gov.tw/001/Upload/files/site_content/M0001/juyin/html_ch/index.html"}
+			{"title":"english", "url":"https://language.moe.gov.tw/001/Upload/files/site_content/M0001/juyin/html_en/index.html"},
+			{"title":"chinese", "url":"https://language.moe.gov.tw/001/Upload/files/site_content/M0001/juyin/html_ch/index.html"}
 			]
 		},
 	{ 	"title":"Japanese Layout Requirements", 
@@ -1300,7 +1301,7 @@ justification = {
 		"sections": [ 
 			]
 		},
-	{ 	"title":"Rule-based expert system for Urdu nastaleeq justification", "url":"http://www.cle.org.pk/Publication/papers/2004/rule-based-expert-system.pdf",
+	{ 	"title":"Rule-based expert system for Urdu nastaleeq justification", "url":"https://www.cle.org.pk/Publication/papers/2004/rule-based-expert-system.pdf",
 		"sections": [ 
 			]
 		},
@@ -1333,6 +1334,11 @@ justification = {
 			{"title":"Opportunities for Inter-character Space Reduction during Line Adjustment", "url":"https://www.w3.org/TR/jlreq/#opportunities_for_intercharacter_space_reduction_during_line_adjustment"},
 			{"title":"Opportunities for Inter-character Space Expansion during Line Adjustment", "url":"https://www.w3.org/TR/jlreq/#opportunities_for_intercharacter_space_expansion_during_line_adjustment"},
 			{"title":"Paragraph Adjustment Rules", "url":"https://www.w3.org/TR/jlreq/#paragraph_adjustment_rules"}
+			]
+		},
+	{ 	"title":"Khmer Layout Requirements",
+		"sections": [ 
+			{"title":"Text alignment & justification", "url":"https://www.w3.org/International/sealreq/khmer/#h_alignment"},
 			]
 		},
 	{ 	"title":"Latin Layout Requirements",
@@ -1877,14 +1883,25 @@ interaction = {
 
 
 "spec_links": [
+	{	"title":"HTML",
+		"sections": [
+			{"title":"The <code>input</code> element", "url":"https://html.spec.whatwg.org/multipage/input.html#the-input-element"},
+			{"title":"The <code>select</code> element", "url":"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element"},
+			{"title":"The <code>textarea</code> element", "url":"https://html.spec.whatwg.org/multipage/form-elements.html#the-textarea-element"},
+			{"title":"The <code>fieldset</code> element", "url":"https://html.spec.whatwg.org/multipage/form-elements.html#the-fieldset-element"},
+			]
+		}
 	],
 
 
 "tests": [
+	["CSS3 Writing Modes: vertical text","https://w3c.github.io/i18n-tests/results/writing-mode-vertical#rl_forms"],
 	],
 
 
 "gap_analysis": [
+	["Chinese","https://www.w3.org/TR/clreq-gap/#interaction"],
+	["Japanese","https://www.w3.org/TR/jpan-gap/#interaction"],
 	["Mongolian","https://www.w3.org/TR/mong-gap/#interaction"],
 	]
 }
