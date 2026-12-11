@@ -79,8 +79,8 @@ langData = [
 
 
 {script:"Hani", languages:[
-{lang: "SChinese", url:"https://www.w3.org/TR/clreq-gap/", tentative:true, writing_mode:"1", bidi_text:"-", fonts:"1", glyphs:"-", cursive:"-", letterforms:"-", transforms:"-", encoding:"2", segmentation:"-", punctuation_etc:"", quotations:"2", emphasis:"2", abbrev:"", inline_notes:"1", text_decoration:"1", data_formats:"-", line_breaking:"2", justification:"", spacing:"2", baselines:"-", lists:"1", initials:"-", page_layout:"", grids_tables:"", footnotes_etc:"", headers_footers:"", interaction:"1"},
-{lang: "TChinese", url:"https://www.w3.org/TR/clreq-gap/", tentative:true, writing_mode:"1", bidi_text:"-", fonts:"1", glyphs:"-", cursive:"-", letterforms:"-", transforms:"-", encoding:"2", segmentation:"-", punctuation_etc:"", quotations:"2", emphasis:"2", abbrev:"", inline_notes:"1", text_decoration:"1", data_formats:"-", line_breaking:"2", justification:"", spacing:"2", baselines:"-", lists:"1", initials:"-", page_layout:"", grids_tables:"", footnotes_etc:"", headers_footers:"", interaction:"1"},
+{lang: "SChinese", url:"https://www.w3.org/TR/clreq-gap/", tentative:true, writing_mode:"1", bidi_text:"-", fonts:"1", glyphs:"1", cursive:"-", letterforms:"-", transforms:"-", encoding:"2", segmentation:"-", punctuation_etc:"", quotations:"2", emphasis:"2", abbrev:"", inline_notes:"1", text_decoration:"1", data_formats:"-", line_breaking:"3", justification:"", spacing:"1", baselines:"-", lists:"1", initials:"-", page_layout:"", grids_tables:"", footnotes_etc:"", headers_footers:"", interaction:"1"},
+{lang: "TChinese", url:"https://www.w3.org/TR/clreq-gap/", tentative:true, writing_mode:"1", bidi_text:"-", fonts:"1", glyphs:"1", cursive:"-", letterforms:"-", transforms:"-", encoding:"2", segmentation:"-", punctuation_etc:"", quotations:"2", emphasis:"2", abbrev:"", inline_notes:"1", text_decoration:"1", data_formats:"-", line_breaking:"3", justification:"", spacing:"1", baselines:"-", lists:"1", initials:"-", page_layout:"", grids_tables:"", footnotes_etc:"", headers_footers:"", interaction:"1"},
 ]},
 
 {script:"Hebr", languages:[
